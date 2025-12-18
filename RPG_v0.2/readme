@@ -1,0 +1,30 @@
+This file includes the codes that implements Riemannian proximal gradient methods, 
+    including ManPG, ManPG-Ada, AManPG, RPG, and ARPG. See more details in:
+      Riemannian Proximal Gradient Methods, by Wen Huang and Ke Wei
+
+It has two directories:
+./ObliqueSPCA/*         include codes for solving a sparse PCA model on oblique manifold
+./StiefelSPCA/*         include codes for solving a sparse PCA model on Stiefel manifold
+
+
+It has 7 files in ./ObliqueSPCA/*
+Compare_all.m						(compare the six algorithms using random data)
+Driver_ManPG.m          (implementation of ManPG)
+Driver_ManPG_Ada.m      (implementation of ManPG_Ada)
+Driver_AManPG.m         (implementation of AManPG)
+Driver_RPG.m          	(implementation of RPG)
+Driver_RPG_Ada.m        (implementation of RPG_Ada)
+Driver_ARPG.m          	(implementation of ARPG)
+
+It has 8 files in ./StiefelSPCA/*
+
+Compare_all.m						(compare the six algorithms using random data)
+Driver_ManPG.m          (implementation of ManPG)
+Driver_ManPG_Ada.m      (implementation of ManPG_Ada)
+Driver_AManPG.m         (implementation of AManPG)
+Driver_RPG.m          	(implementation of RPG)
+Driver_ARPG.m          	(implementation of ARPG)
+RPMWH.m                 (solving the Riemannian proxima mapping on the Stiefel manifold)
+
+By Wen Huang
+wen.huang@xmu.edu.cn
